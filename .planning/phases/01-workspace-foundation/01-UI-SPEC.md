@@ -1,10 +1,11 @@
 ---
 phase: 1
 slug: workspace-foundation
-status: draft
+status: approved
 shadcn_initialized: false
 preset: none
 created: 2026-04-20
+reviewed_at: 2026-04-20T11:47:00-04:00
 ---
 
 # Phase 1 - UI Design Contract
@@ -51,6 +52,11 @@ Terminal note:
 | Open Workspace | One centered column, 72-88 columns wide. Title, one-sentence subtitle, path input, validation line, primary button, and secondary current-directory action. No multi-pane layout. | `Open Workspace` | [01-CONTEXT.md](./01-CONTEXT.md) D-10 + default |
 | Workspace | Single-column summary first, runtime status section second, saved session IDs third. Header shows repo name; full absolute repo path appears in the body. Footer always shows key hints. | `Retry Preflight` | [ROADMAP.md](../../ROADMAP.md) + [01-CONTEXT.md](./01-CONTEXT.md) D-08 |
 | Runtime cards | Show `codex` and `claude` side-by-side when width is at least 100 columns; stack vertically below that. Each card shows runtime name, status label, version or failure detail, and remediation text. | view only | [ROADMAP.md](../../ROADMAP.md) + [01-CONTEXT.md](./01-CONTEXT.md) D-06 and D-08 |
+
+Visual hierarchy:
+- Open Workspace focal point: the repository path input plus the adjacent `Open Workspace` CTA cluster is the primary visual anchor and should receive the strongest contrast on the screen.
+- Secondary emphasis: the validation line sits directly beneath the input and changes color by state, but it must never outshine the input/CTA cluster.
+- Workspace screen focal point: the runtime status section is the first high-attention block after the summary because Phase 1 success depends on fast preflight clarity.
 
 ---
 
@@ -148,11 +154,11 @@ Supplemental semantic colors:
 
 ## Checker Sign-Off
 
-- [ ] Dimension 1 Copywriting: PASS
-- [ ] Dimension 2 Visuals: PASS
-- [ ] Dimension 3 Color: PASS
-- [ ] Dimension 4 Typography: PASS
-- [ ] Dimension 5 Spacing: PASS
-- [ ] Dimension 6 Registry Safety: PASS
+- [x] Dimension 1 Copywriting: PASS
+- [x] Dimension 2 Visuals: PASS
+- [x] Dimension 3 Color: PASS
+- [x] Dimension 4 Typography: PASS
+- [x] Dimension 5 Spacing: PASS
+- [x] Dimension 6 Registry Safety: PASS
 
-**Approval:** pending
+**Approval:** approved 2026-04-20
