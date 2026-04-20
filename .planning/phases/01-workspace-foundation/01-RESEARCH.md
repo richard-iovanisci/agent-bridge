@@ -721,22 +721,22 @@ async def test_cwd_creates_and_reopens_workspace(tmp_xdg, fake_repo):
 
 If this table becomes longer than 5 items in a future research cycle, revisit via `/gsd-discuss-phase` to lock answers.
 
-## Open Questions
+## Open Questions (RESOLVED)
 
 1. **Should `New/Open Workspace` screen default-populate its input with `os.getcwd()`?**
    - What we know: D-09 says CLI default is cwd; the screen is an explicit override path.
    - What's unclear: Seeding the input with cwd shortens a keystroke but may confuse users who pushed the screen to escape from cwd.
-   - Recommendation: Default empty, show cwd as placeholder ("Current directory: /x/y/z — press Enter to use"). Low-cost, no architectural impact.
+   - RESOLVED: Default empty, show cwd as placeholder ("Current directory: /x/y/z — press Enter to use"). Low-cost, no architectural impact.
 
 2. **Do we surface the preflight badge on the Welcome screen too, or only after a workspace is open?**
    - What we know: D-08 says preflight is non-blocking for startup but blocks consensus later.
    - What's unclear: Whether to run preflight at App mount (before any screen) or on entering WorkspaceScreen.
-   - Recommendation: Run at App mount (so it finishes while user picks a repo); render badge on WorkspaceScreen. No architectural change either way.
+   - RESOLVED: Run at App mount (so it finishes while user picks a repo); render badge on WorkspaceScreen. No architectural change either way.
 
 3. **How aggressively should we validate that `repo_path` stays valid across launches?**
    - What we know: Users can move or delete a repo between sessions.
    - What's unclear: Whether to skip broken rows silently or show a "workspace path missing" entry in a future history view (Phase 5 territory).
-   - Recommendation: Phase 1 stores and returns them as-is; Phase 5 owns the "stale workspace" UX.
+   - RESOLVED: Phase 1 stores and returns them as-is; Phase 5 owns the "stale workspace" UX.
 
 ## Environment Availability
 
