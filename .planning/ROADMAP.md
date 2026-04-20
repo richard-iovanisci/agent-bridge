@@ -29,9 +29,10 @@ Agent Bridge starts as a small local TUI for brokering written consensus between
 2. User can reopen the latest workspace for a repository without re-entering basic repo metadata
 3. App stores repo path plus runtime session references in durable local state
 4. App reports whether `codex` and `claude` are available before the consensus loop starts
-**Plans**: 3 plans
+**Plans**: 4 plans
 
 Plans:
+- [ ] 01-00: Wave 0 test infrastructure (pyproject.toml, conftest fixtures, RED-state test stubs for WORK-01/02/03 + RT-01)
 - [ ] 01-01: Create the Python package, Textual app shell, and workspace entry screen
 - [ ] 01-02: Add repo-scoped workspace persistence and stored runtime session metadata
 - [ ] 01-03: Add CLI preflight checks and operator-facing status feedback
@@ -120,7 +121,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Workspace Foundation | 0/3 | Not started | - |
+| 1. Workspace Foundation | 0/4 | Not started | - |
 | 2. Runtime Adapters | 0/3 | Not started | - |
 | 3. Consensus Loop | 0/2 | Not started | - |
 | 4. Tie-Break and Drafting | 0/2 | Not started | - |
